@@ -1,0 +1,19 @@
+# macOS / 編輯器
+.DS_Store
+.idea/
+.vscode/
+
+# 備份（install.sh --force 產生）
+*.bak
+*.bak.*
+
+# 機密：寧可先擋
+.env
+.env.*
+
+# 在這個 repo 裡試跑 install.sh 時產生的東西
+.agent/
+/scripts/
+CLAUDE.md
+AGENTS.md
+__pycache__/
